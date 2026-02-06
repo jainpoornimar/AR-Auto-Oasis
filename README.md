@@ -58,7 +58,7 @@ Application screenshots showcasing the UI and AR experience are available in the
 ---
 
 ## 👩‍💻 Author
-**Poornima **  
+  Poornima 
 - GitHub: https://github.com/jainpoornimar  
 - Portfolio: https://jainpoornimar.github.io/portfolio  
 
