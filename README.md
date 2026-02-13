@@ -28,7 +28,7 @@ Due to project size and environment constraints, the full source code is not inc
 The APK file exceeds GitHub’s file size limit.
 
 🔗 **Download APK:**  
-👉 https://drive.google.com/drive/folders/18IKEl2E538I5j-U8AGD0SvGRZjxj3jmz?usp=sharing
+👉 https://drive.google.com/file/d/1DoAm-OfquBtGZOZ98jVKfvo8Vqx2mvHf/view?usp=sharing
 
 > Note: Install the APK on an AR-supported Android device for best experience.
 
